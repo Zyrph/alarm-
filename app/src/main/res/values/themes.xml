@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QuizWake" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_indigo</item>
+        <item name="colorSecondary">@color/accent_cyan</item>
+        <item name="colorError">@color/status_danger</item>
+        <item name="android:windowBackground">@color/bg_obsidian</item>
+        <item name="android:statusBarColor">@color/bg_obsidian</item>
+        <item name="android:navigationBarColor">@color/surface_card</item>
+    </style>
+
+    <style name="Theme.QuizWake.Ring" parent="Theme.QuizWake">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:navigationBarColor">@color/bg_obsidian</item>
+    </style>
+</resources>

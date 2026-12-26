@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuizWake</string>
+    <string name="tagline">Smart Anti-Cheat Quiz Alarm</string>
+    <string name="nav_alarms">Alarms</string>
+    <string name="nav_decks">Decks</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+</resources>
